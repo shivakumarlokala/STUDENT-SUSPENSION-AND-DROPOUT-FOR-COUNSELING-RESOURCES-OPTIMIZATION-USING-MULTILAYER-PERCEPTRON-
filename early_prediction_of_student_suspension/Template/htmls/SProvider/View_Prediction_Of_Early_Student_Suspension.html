@@ -1,0 +1,153 @@
+{% extends 'SProvider/design1.html' %}
+{% block researchblock %}
+
+
+<link rel="icon" href="images/icon.png" type="image/x-icon" />
+
+	<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css?family=Righteous" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fredoka+One" rel="stylesheet">
+
+
+
+		<style>
+			body {background-color:#000000;}
+			.container-fluid {padding:50px;}
+			.container{background-color:white;padding:50px;   }
+			#title{font-family: 'Fredoka One', cursive;
+}
+			.text-uppercase{
+			font-family: 'Righteous', cursive;
+
+			}
+			.tweettext{
+
+    border: 2px solid yellowgreen;
+    width: 1104px;
+    height: 442px;
+    overflow: scroll;
+    background-color:;
+}
+		.style1 {
+	color: brown;
+	font-weight: bold;
+}
+.style12 {color:greenyellow; font-weight: bold; }
+        </style>
+
+	<body>
+	<div class="container-fluid">
+		<div class="container">
+
+			<div class="row">
+				<div class="col-md-5">
+ 					<form role="form" method="POST" >
+						{% csrf_token %}
+						<fieldset>
+							<p align="center" class="text-uppercase pull-center style1">View Early Prediction of Student Suspension and Dropout Details  !!! </p>
+                            <hr>
+                            <div class="tweettext">
+                               <table width="739" border="5" align="center" bordercolor="#FF00FF">
+                               <tr>
+                                   <td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">Fid</span></div>
+                                   </div></td>
+                                   <td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">fname</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">lname</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">email</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">gender</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">ptjob</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">adays</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">eactivities</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">wsshours</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">caspiration</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">math_score</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">hscore</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">pscore</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">cscore</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">bscore</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">escore</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">gscore</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">banalysis</span></div>
+                                   </div></td>
+<td width="366" bgcolor="#FF0000"><div align="center" class="style12">
+                                     <div align="center"><span class="style8 style6">Prediction</span></div>
+                                   </div></td>
+                      </tr>
+                            {% for object in list_objects %}
+                      <tr>
+
+                      <td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.Fid}}</div></td>	
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.fname}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.lname}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.email}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.gender}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.ptjob}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.adays}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.eactivities}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.wsshours}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.caspiration}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.math_score}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.hscore}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.pscore}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.cscore}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.bscore}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.escore}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.gscore}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.banalysis}}</div></td>
+<td bgcolor="#FFFFFF" style="color:red; font-size:20px; font-family:fantasy" ><div align="center">{{object.Prediction}}</div></td>
+                        </tr>
+
+                                        {% endfor %}
+                      </table>
+
+                            </div>
+
+
+
+
+						</fieldset>
+					</form>
+				</div>
+
+				<div class="col-md-2">
+					<!-------null------>
+				</div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
+    <tr>
